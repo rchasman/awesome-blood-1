@@ -2209,6 +2209,18 @@
       "stars_delta": 0
     },
     {
+      "name": "blood-orng",
+      "slug": "JalopyMusic/blood-orng",
+      "category": "graphics-media",
+      "description": "Framework for writing audio plug-ins in Blood: VST3 effects and instruments, sound building blocks and an offline host to test them.",
+      "stars": 0,
+      "homepage": "https://bloodorng.com",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
       "name": "centrifuge",
       "slug": "uhvesta/centrifuge",
       "category": "editors-packaging",
