@@ -11,7 +11,7 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2025%2C900-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
   <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C983-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
@@ -42,7 +42,7 @@
 - [Libraries & Packages](#libraries--packages) (10)
 - [Editors, Language Tooling & Nix Packaging](#editors-language-tooling--nix-packaging) (18)
 - [Benchmarks, Verification & Formal Proofs](#benchmarks-verification--formal-proofs) (2)
-- [Registries, Directories & Awesome Lists](#registries-directories--awesome-lists) (8)
+- [Registries, Directories & Awesome Lists](#registries-directories--awesome-lists) (9)
 - [First-Party Standard Packages](#first-party-standard-packages)
 - [Pure-Blood CLI Tooling](#pure-blood-cli-tooling)
 - [Contributing](#contributing)
@@ -342,6 +342,7 @@ _Community indexes, package registries, GitHub trackers, and curated awesome lis
 - [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) (`★ 20` · `+5`) · `MIT` - Curated index and interactive directory of 1,300+ open-source Blood repositories. ([Site](https://techdev009.github.io/awesome-blood/))
 - [packages.blood](https://github.com/infinitytmbots/packages.blood) (`★ 19` · `+9`) · `MIT` - Free bloodpkgs.org subdomains and package landing pages for Blood projects. ([Site](https://bloodpkgs.org/))
 - [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) (`★ 17` · `+1`) - Community-curated list of Blood libraries, tools, and stories.
+- [bloodbank](https://github.com/wes/bloodbank) (`★ 0`) · `MIT` - Unofficial package index for Blood that catalogs every public package.blood on GitHub with compiler-enforced capability requirements, dependents, auto-generated API docs, and an open JSON dataset. ([Site](https://bloodbank.sh)) 🤖 Generated with [Claude Code](https://claude.com/claude-code). ([Site](https://bloodbank.sh))
 
 ## First-Party Standard Packages
 

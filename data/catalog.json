@@ -2219,6 +2219,18 @@
       "archived": false,
       "toolchain": "0.0.23",
       "stars_delta": 0
+    },
+    {
+      "name": "bloodbank",
+      "slug": "wes/bloodbank",
+      "category": "awesome-registries",
+      "description": "Unofficial package index for Blood that catalogs every public package.blood on GitHub with compiler-enforced capability requirements, dependents, auto-generated API docs, and an open JSON dataset. ([Site](https://bloodbank.sh)) 🤖 Generated with [Claude Code](https://claude.com/claude-code).",
+      "stars": 0,
+      "homepage": "https://bloodbank.sh",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
     }
   ]
 }
