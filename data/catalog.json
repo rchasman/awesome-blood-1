@@ -1993,6 +1993,18 @@
       "stars_delta": 0
     },
     {
+      "name": "bloodproof",
+      "slug": "LfJohnVo/bloodproof",
+      "category": "ai-agents",
+      "description": "Four agent skills for Blood that cover HTTP and SQL services, effects, verification and upgrades, with example packages that CI checks on a pinned release.",
+      "stars": 3,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
       "name": "bit",
       "slug": "maria-rcks/bit",
       "category": "cli-tui",

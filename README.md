@@ -11,8 +11,8 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2025%2C900-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C983-f59e0b" alt="Community Stars"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C986-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
 </p>
@@ -31,7 +31,7 @@
 - [Top Starred Projects](#top-starred-projects)
 - [Rising Stars](#rising-stars)
 - [Official & Getting Started](#official--getting-started)
-- [AI, Machine Learning & Coding Agents](#ai-machine-learning--coding-agents) (25)
+- [AI, Machine Learning & Coding Agents](#ai-machine-learning--coding-agents) (26)
 - [UI Frameworks, Mobile & Desktop Apps](#ui-frameworks-mobile--desktop-apps) (29)
 - [Browsers, Web Frameworks & Networking](#browsers-web-frameworks--networking) (17)
 - [Databases, Storage & Data Engines](#databases-storage--data-engines) (7)
@@ -134,6 +134,7 @@ _Local LLM inference engines, speech-to-text, autonomous agent runtimes, workspa
 - [Leech (Wasm Agent)](https://github.com/consolelabs/leech) (`★ 13` · `+1`) · `MIT` · `blood 0.0.19` - Small WebAssembly AI agent written in Blood that persists across browser tab refreshes.
 - [b3code](https://github.com/maria-rcks/b3code) (`★ 11`) · `MIT` · `blood 0.0.22` - Rewrite of T3 Code in Blood.
 - [llama.blood (Traves)](https://github.com/Traves-Theberge/llama.blood) (`★ 10`) · `MIT` - LLM inference engine written in Blood. ([Site](https://traves-theberge.github.io/llama.blood/))
+- [bloodproof](https://github.com/LfJohnVo/bloodproof) (`★ 3`) · `MIT` - Four agent skills for Blood that cover HTTP and SQL services, effects, verification and upgrades, with example packages that CI checks on a pinned release.
 - [trauma](https://github.com/davidsmorais/trauma) (`★ 2`) · `blood 0.0.26` - Meeting transcriber written in Blood with AI-generated notes and summaries.
 
 ## UI Frameworks, Mobile & Desktop Apps
